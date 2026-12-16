@@ -18,7 +18,11 @@ Alongside my professional work, I'm expanding my software engineering skills thr
 ## Technical focus
 
 - **Professional experience:** OutSystems, enterprise application development, software engineering.
-- **Currently developing:** Python, applied AI, agent orchestration, API integration and automation.
-- **Hands-on practice:** C#/.NET, SQL, Git, Linux and Docker.
+- **Currently developing:** Python, applied AI, agent orchestration, API integration, automation and Docker.
+- **Hands-on practice:** C#/.NET, SQL, Git and Linux.
 
 I use this profile to document what I'm building, experimenting with and learning.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/lucas-silva-consult/) · [lucas.silva.consult@gmail.com](mailto:lucas.silva.consult@gmail.com)
